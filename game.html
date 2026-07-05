@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Play Game</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAV -->
+
+<nav>
+
+    <div class="logo">🎮 Game Arena</div>
+
+    <ul>
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="game.html">Play Game</a></li>
+
+        <li><a href="about.html">About</a></li>
+
+    </ul>
+
+</nav>
+
+<!-- GAME -->
+
+<div class="game">
+
+    <h2>Choose Your Move</h2>
+
+    <!-- SCOREBOARD -->
+
+    <div class="scoreboard">
+
+        <div class="score-card">
+
+            <h3>You</h3>
+
+            <h1 id="userScore">0</h1>
+
+        </div>
+
+        <div class="score-card">
+
+            <h3>Computer</h3>
+
+            <h1 id="computerScore">0</h1>
+
+        </div>
+
+        <div class="score-card">
+
+            <h3>Draw</h3>
+
+            <h1 id="drawScore">0</h1>
+
+        </div>
+
+    </div>
+
+    <!-- CHOICES -->
+
+    <div class="choices">
+
+        <div>
+
+            <h3>You</h3>
+
+            <div id="userChoice" class="choice">❔</div>
+
+        </div>
+
+        <div>
+
+            <h3>Computer</h3>
+
+            <div id="computerChoice" class="choice">❔</div>
+
+        </div>
+
+    </div>
+
+    <!-- BUTTONS -->
+
+    <div class="buttons">
+
+        <button onclick="play('rock')">✊ Rock</button>
+
+        <button onclick="play('paper')">✋ Paper</button>
+
+        <button onclick="play('scissors')">✌ Scissors</button>
+
+    </div>
+
+    <!-- RESULT -->
+
+    <h2 id="result">Start Playing!</h2>
+
+    <!-- ROUND -->
+
+    <h3>Round: <span id="round">0</span></h3>
+
+    <!-- RESET -->
+
+    <button onclick="resetGame()">Reset Game</button>
+
+    <!-- HISTORY -->
+
+    <div class="history">
+
+        <h2>Match History</h2>
+
+        <ul id="historyList"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
